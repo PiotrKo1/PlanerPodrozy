@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "name": "Weekend w Pradze od znajomego",
+  "destination": "Praga",
+  "startDate": "2027-05-01",
+  "endDate": "2027-05-02",
+  "places": [
+    { "name": "Most Karola", "category": "ZABYTEK", "lat": 50.0865, "lng": 14.4114, "day": 1, "order": 0 },
+    { "name": "Rynek Staromiejski", "category": "ZABYTEK", "lat": 50.0875, "lng": 14.4213, "day": 1, "order": 1 },
+    { "name": "Hradczany", "category": "ZABYTEK", "lat": 50.0904, "lng": 14.4005, "day": 2, "order": 0 }
+  ]
+}

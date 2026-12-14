@@ -1,0 +1,275 @@
+[
+  {
+    "id": "wro-rynek",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "ZABYTEK",
+    "title": "Rynek i Stary Ratusz",
+    "description": "Serce Starego Miasta z gotyckim ratuszem i kolorowymi kamienicami.",
+    "lat": 51.11,
+    "lng": 17.032
+  },
+  {
+    "id": "wro-plac-solny",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "ZABYTEK",
+    "title": "Plac Solny",
+    "description": "Kwiatowy plac tuż obok Rynku, czynny całą dobę.",
+    "lat": 51.1093,
+    "lng": 17.0303
+  },
+  {
+    "id": "wro-elzbieta",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "ZABYTEK",
+    "title": "Bazylika św. Elżbiety",
+    "description": "Gotycki kościół z tarasem widokowym na wieży.",
+    "lat": 51.1113,
+    "lng": 17.0297
+  },
+  {
+    "id": "wro-uniwersytet",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "ZABYTEK",
+    "title": "Uniwersytet Wrocławski i Aula Leopoldina",
+    "description": "Barokowy gmach z jedną z najpiękniejszych auli w Europie.",
+    "lat": 51.1141,
+    "lng": 17.0342
+  },
+  {
+    "id": "wro-ostrow",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "ZABYTEK",
+    "title": "Ostrów Tumski i Katedra",
+    "description": "Najstarsza część miasta, wieczorem zapalane ręcznie latarnie gazowe.",
+    "lat": 51.1142,
+    "lng": 17.0465
+  },
+  {
+    "id": "wro-most-tumski",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "ZABYTEK",
+    "title": "Most Tumski",
+    "description": "Most zakochanych łączący Wyspę Piasek z Ostrowem Tumskim.",
+    "lat": 51.1141,
+    "lng": 17.0433
+  },
+  {
+    "id": "wro-hala-stulecia",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "ZABYTEK",
+    "title": "Hala Stulecia i Pergola",
+    "description": "Obiekt z listy UNESCO z fontanną multimedialną.",
+    "lat": 51.1069,
+    "lng": 17.0772
+  },
+  {
+    "id": "wro-panorama",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "MUZEUM",
+    "title": "Panorama Racławicka",
+    "description": "Monumentalny obraz bitwy pod Racławicami w rotundzie.",
+    "lat": 51.1099,
+    "lng": 17.0444
+  },
+  {
+    "id": "wro-muzeum-narodowe",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "MUZEUM",
+    "title": "Muzeum Narodowe",
+    "description": "Sztuka śląska i polska w gmachu porośniętym winoroślą.",
+    "lat": 51.1106,
+    "lng": 17.0476
+  },
+  {
+    "id": "wro-pan-tadeusz",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "MUZEUM",
+    "title": "Muzeum Pana Tadeusza",
+    "description": "Interaktywne muzeum z rękopisem epopei, przy Rynku.",
+    "lat": 51.1104,
+    "lng": 17.0308
+  },
+  {
+    "id": "wro-hydropolis",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "MUZEUM",
+    "title": "Hydropolis",
+    "description": "Centrum wiedzy o wodzie w dawnym zbiorniku wodociągowym.",
+    "lat": 51.1063,
+    "lng": 17.0571
+  },
+  {
+    "id": "wro-ogrod-japonski",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "PARK",
+    "title": "Ogród Japoński",
+    "description": "Ogród z oczkami wodnymi w Parku Szczytnickim.",
+    "lat": 51.1095,
+    "lng": 17.08
+  },
+  {
+    "id": "wro-park-szczytnicki",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "PARK",
+    "title": "Park Szczytnicki",
+    "description": "Największy park miasta, obok Hali Stulecia.",
+    "lat": 51.112,
+    "lng": 17.079
+  },
+  {
+    "id": "wro-zoo",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "PARK",
+    "title": "ZOO Wrocław i Afrykarium",
+    "description": "Najstarsze zoo w Polsce z oceanarium afrykańskim.",
+    "lat": 51.1043,
+    "lng": 17.0752
+  },
+  {
+    "id": "wro-ogrod-botaniczny",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "PARK",
+    "title": "Ogród Botaniczny",
+    "description": "Zielona oaza tuż za Ostrowem Tumskim.",
+    "lat": 51.1158,
+    "lng": 17.0477
+  },
+  {
+    "id": "wro-wyspa-slodowa",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "PARK",
+    "title": "Wyspa Słodowa",
+    "description": "Ulubione miejsce spotkań nad Odrą.",
+    "lat": 51.1158,
+    "lng": 17.0355
+  },
+  {
+    "id": "wro-hala-targowa",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "JEDZENIE",
+    "title": "Hala Targowa",
+    "description": "Targ z lokalnymi produktami i barami.",
+    "lat": 51.1127,
+    "lng": 17.0393
+  },
+  {
+    "id": "wro-sky-tower",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "INNE",
+    "title": "Sky Tower",
+    "description": "Najwyższy budynek miasta z tarasem widokowym.",
+    "lat": 51.0946,
+    "lng": 17.0196
+  },
+  {
+    "id": "wro-papa-krasnal",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "INNE",
+    "title": "Papa Krasnal",
+    "description": "Start szlaku wrocławskich krasnali.",
+    "lat": 51.1067,
+    "lng": 17.0313
+  },
+  {
+    "id": "wro-dworzec",
+    "city": "Wrocław",
+    "section": "ATRAKCJE",
+    "category": "TRANSPORT",
+    "title": "Dworzec Główny",
+    "description": "Zabytkowy dworzec kolejowy, obok dworzec autobusowy.",
+    "lat": 51.0983,
+    "lng": 17.0366
+  },
+  {
+    "id": "wro-bilety",
+    "city": "Wrocław",
+    "section": "TRANSPORT",
+    "title": "Bilety MPK",
+    "description": "Jednorazowy 4,60 zł, 24 h 15 zł, 72 h 32 zł. W pojazdach płacisz tylko kartą.",
+    "url": "https://www.wroclaw.pl/komunikacja/mpk-wroclaw-ceny-biletow"
+  },
+  {
+    "id": "wro-lotnisko",
+    "city": "Wrocław",
+    "section": "TRANSPORT",
+    "title": "Dojazd z lotniska",
+    "description": "Autobus 106 (nocą 206) między Dworcem Głównym a lotniskiem, średnio co 15 minut.",
+    "url": "https://www.wroclaw.pl/lotnisko-i-nowy-terminal"
+  },
+  {
+    "id": "wro-rower",
+    "city": "Wrocław",
+    "section": "TRANSPORT",
+    "title": "Wrocławski Rower Miejski",
+    "description": "Pierwsze 20 minut gratis, potem 3 zł za minuty 21–60. Działa cały rok.",
+    "url": "https://www.wroclaw.pl/sport/wroclawski-rower-miejski-wrm-w-nowej-wersji-cennik-jak-wypozyczyc"
+  },
+  {
+    "id": "wro-it-rynek",
+    "city": "Wrocław",
+    "section": "INFORMACJA",
+    "title": "Informacja turystyczna, Rynek 14",
+    "description": "Codziennie 9:00–19:00. Mapy, przewodniki, pamiątki.",
+    "lat": 51.1097,
+    "lng": 17.031,
+    "phone": "+48713443111"
+  },
+  {
+    "id": "wro-it-krasnale",
+    "city": "Wrocław",
+    "section": "INFORMACJA",
+    "title": "Dwarf INFO, Sukiennice 12",
+    "description": "Punkt informacji o krasnalach i ich mapy."
+  },
+  {
+    "id": "alarm-112",
+    "city": "Wrocław",
+    "section": "ALARMOWE",
+    "title": "Numer alarmowy 112",
+    "description": "Policja, pogotowie, straż pożarna.",
+    "phone": "112"
+  },
+  {
+    "id": "alarm-999",
+    "city": "Wrocław",
+    "section": "ALARMOWE",
+    "title": "Pogotowie ratunkowe 999",
+    "description": "Wezwanie karetki.",
+    "phone": "999"
+  },
+  {
+    "id": "alarm-998",
+    "city": "Wrocław",
+    "section": "ALARMOWE",
+    "title": "Straż pożarna 998",
+    "description": "Pożar i zagrożenia.",
+    "phone": "998"
+  },
+  {
+    "id": "alarm-997",
+    "city": "Wrocław",
+    "section": "ALARMOWE",
+    "title": "Policja 997",
+    "description": "Zgłoszenia na policję.",
+    "phone": "997"
+  }
+]

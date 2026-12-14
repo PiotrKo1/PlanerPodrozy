@@ -1,5 +1,6 @@
 package com.example.planerpodryzaliczenie.data.local
 
+import androidx.room.AutoMigration
 import androidx.room.Database
 import androidx.room.RoomDatabase
 import com.example.planerpodryzaliczenie.data.local.dao.GuideDao
@@ -13,8 +14,9 @@ import com.example.planerpodryzaliczenie.data.local.entity.TripEntity
 
 @Database(
     entities = [TripEntity::class, PlaceEntity::class, RouteEntity::class, GuideItemEntity::class],
-    version = 1,
-    exportSchema = true
+    version = 2,
+    exportSchema = true,
+    autoMigrations = [AutoMigration(from = 1, to = 2)]
 )
 abstract class AppDatabase : RoomDatabase() {
     abstract fun tripDao(): TripDao

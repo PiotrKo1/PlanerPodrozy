@@ -9,8 +9,8 @@ import kotlinx.coroutines.flow.Flow
 
 @Dao
 interface GuideDao {
-    @Query("SELECT * FROM guide_items WHERE section = :section ORDER BY title")
-    fun observeSection(section: GuideSection): Flow<List<GuideItemEntity>>
+    @Query("SELECT * FROM guide_items WHERE city = :city AND section = :section ORDER BY title")
+    fun observeSection(city: String, section: GuideSection): Flow<List<GuideItemEntity>>
 
     @Query("SELECT COUNT(*) FROM guide_items")
     suspend fun count(): Int
